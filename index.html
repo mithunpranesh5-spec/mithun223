@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sign Up | Stackly Foundation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="signup.css">
+
+</head>
+
+<body>
+
+<div class="background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="container">
+
+<div class="signup-card">
+
+<div class="left">
+
+<div class="logo">
+<i class="fa-solid fa-hand-holding-heart"></i>
+</div>
+
+<h1>Create Account</h1>
+
+<p>
+Join Stackly Foundation and become a part of our growing community.
+Create your account to participate in donations, volunteer programs,
+events and much more.
+</p>
+
+<ul>
+
+<li>
+<i class="fa-solid fa-circle-check"></i>
+Easy Registration
+</li>
+
+<li>
+<i class="fa-solid fa-circle-check"></i>
+100% Secure
+</li>
+
+<li>
+<i class="fa-solid fa-circle-check"></i>
+Volunteer Opportunities
+</li>
+
+<li>
+<i class="fa-solid fa-circle-check"></i>
+Donation Dashboard
+</li>
+
+</ul>
+
+</div>
+
+<div class="right">
+
+<form id="signupForm">
+
+<h2>Sign Up</h2>
+
+<div class="row">
+
+<div class="input-box">
+<label>First Name</label>
+<div class="input-field">
+<i class="fa-solid fa-user"></i>
+<input
+type="text"
+placeholder="Enter First Name"
+required>
+</div>
+</div>
+
+<div class="input-box">
+<label>Last Name</label>
+<div class="input-field">
+<i class="fa-solid fa-user"></i>
+<input
+type="text"
+placeholder="Enter Last Name"
+required>
+</div>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Mobile Number</label>
+<div class="input-field">
+<i class="fa-solid fa-phone"></i>
+<input
+type="tel"
+placeholder="Enter Mobile Number"
+maxlength="10"
+required>
+</div>
+</div>
+
+<div class="input-box">
+<label>Email Address</label>
+<div class="input-field">
+<i class="fa-solid fa-envelope"></i>
+<input
+type="email"
+placeholder="Enter Email"
+required>
+</div>
+</div>
+
+</div>
+
+<div class="input-box full">
+
+<label>Address</label>
+
+<div class="input-field textarea">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<textarea
+placeholder="Enter Address"
+required></textarea>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>City</label>
+
+<div class="input-field">
+
+<i class="fa-solid fa-city"></i>
+
+<select required>
+
+<option value="">Select City</option>
+
+<option>Chennai</option>
+<option>Coimbatore</option>
+<option>Madurai</option>
+<option>Trichy</option>
+<option>Salem</option>
+<option>Tiruppur</option>
+<option>Erode</option>
+<option>Vellore</option>
+<option>Thoothukudi</option>
+<option>Tirunelveli</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="input-box">
+
+<label>PIN Code</label>
+
+<div class="input-field">
+
+<i class="fa-solid fa-map-pin"></i>
+
+<input
+type="text"
+maxlength="6"
+placeholder="PIN Code"
+required>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Date of Birth</label>
+
+<div class="input-field">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<input
+type="date"
+required>
+
+</div>
+
+</div>
+<div class="input-box">
+
+    <label>Gender</label>
+
+    <div class="gender-box">
+
+        <label class="gender-option">
+            <input type="checkbox" name="gender" value="Male">
+            <span>Male</span>
+        </label>
+
+        <label class="gender-option">
+            <input type="checkbox" name="gender" value="Female">
+            <span>Female</span>
+        </label>
+
+        <label class="gender-option">
+            <input type="checkbox" name="gender" value="Other">
+            <span>Other</span>
+        </label>
+
+    </div>
+
+</div>
+
+</div>
+
+<button
+type="submit"
+class="signup-btn">
+
+Sumbit
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+<div class="bottom-text">
+
+Already have an account?
+
+<a href="login.html">
+Login
+</a>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="popup" class="popup">
+
+<div class="popup-box">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>Registration Successful</h2>
+
+<p>
+Thank you for signing up with Stackly Foundation.
+</p>
+
+<button onclick="closePopup()">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+<script src="signup.js"></script>
+
+</body>
+</html>
